@@ -77,12 +77,7 @@ export default function LoginPage() {
           </p>
         </div>
 
-        {/* Demo credentials */}
-        <div className="card mt-4" style={{ fontSize: '12px', color: '#7a7a9a' }}>
-          <div style={{ fontFamily: 'JetBrains Mono, monospace', marginBottom: '6px', color: '#4d96ff' }}>Demo credentials</div>
-          <div>Email: <span style={{ color: '#e8e8f0' }}>admin@hms.com</span></div>
-          <div>Password: <span style={{ color: '#e8e8f0' }}>admin123</span></div>
-        </div>
+
       </div>
     </div>
   )

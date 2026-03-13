@@ -1,4 +1,5 @@
 // components/layout/Sidebar.js
+import { useState, useEffect } from 'react'
 import { useRouter } from 'next/router'
 import Link from 'next/link'
 import { clearAuth, getUser } from '../../lib/auth'
@@ -18,7 +19,11 @@ const NAV = [
 
 export default function Sidebar() {
   const router = useRouter()
-  const user = getUser()
+  const [user, setUser] = useState(null)
+
+  useEffect(() => {
+    setUser(getUser())
+  }, [])
 
   function logout() {
     clearAuth()
